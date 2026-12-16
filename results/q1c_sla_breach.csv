@@ -1,0 +1,4 @@
+delivery_type,total_orders,breached,breach_rate_pct
+Same city (24 h),305,120,39.34
+Outside city (48 h),395,162,41.01
+All orders,700,282,40.29
